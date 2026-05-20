@@ -1,0 +1,9 @@
+Flask>=2.2
+customtkinter>=5.0
+PyQt5>=5.15
+ttkbootstrap>=1.8
+matplotlib>=3.7
+pygame>=2.1
+pandas>=2.1
+scikit-learn>=1.4
+mysql-connector-python>=8.0
